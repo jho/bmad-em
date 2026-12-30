@@ -1,0 +1,8 @@
+# Local development tools and generated BMAD runtime
+/.agents/skills/
+/.claude/skills/
+/_bmad/
+/skills-lock.json
+node_modules/
+__pycache__/
+.DS_Store
